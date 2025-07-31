@@ -1,0 +1,1 @@
+{"statusCode":200,"body":"{\"message\":\"Message sent successfully to SQS\",\"messageId\":\"3d4f2729-58e7-4144-aa8e-ab41392181a0\",\"traceId\":\"Root=1-68878ae3-13da367c55ee2369346c4de6;Parent=028156917c7dbe5d;Sampled=1;Lineage=1:c4d816bf:0\"}"}
